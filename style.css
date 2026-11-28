@@ -2441,4 +2441,136 @@ body::after {
     .hero-branded .hero-content h1 { font-size: 21px; }
     .hero-controls { gap: 4px; }
 }
+
+
+/* =====================================================
+   SDZO SYSTEM 2.1
+   ETAPA 05: JERARQUIA VISUAL DE LA PORTADA
+
+   OBJETIVOS:
+   - Mantener el logotipo como elemento principal.
+   - Aumentar el tamaño del nombre del servicio.
+   - Reducir el tamaño de la frase publicitaria.
+   - Mantener las dimensiones de la portada.
+   - Conservar las fotografias originales.
+   ===================================================== */
+
+
+/* 01. TITULO PRINCIPAL DEL SERVICIO
+
+   Ejemplos:
+   EDICION AUDIOVISUAL
+   MANTENIMIENTO INFORMATICO
+   DISEÑO GRAFICO
+
+   Modificar font-size para cambiar su tamaño.
+*/
+
+.hero-branded .hero-label {
+
+    display: block;
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+
+    line-height: 1.2;
+
+    color: #00ff99;
+
+    margin-top: 8px;
+
+    margin-bottom: 10px;
+
+    text-shadow: 0 2px 8px #00000080;
+
+}
+
+
+/* 02. FRASE PUBLICITARIA
+
+   Texto complementario debajo del titulo.
+   Debe ser mas pequeño que el nombre del servicio.
+*/
+
+.hero-branded .hero-content h1 {
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    line-height: 1.25;
+
+    margin-top: 5px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* 03. DESCRIPCION DE LA ACTIVIDAD */
+
+.hero-branded .hero-content p {
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    color: #e1eee6;
+
+    margin-top: 5px;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* 04. ESPACIADO DE LOS BOTONES */
+
+.hero-branded .hero-buttons {
+
+    margin-top: 10px;
+
+    gap: 10px;
+
+}
+
+
+/* 05. ADAPTACION A TELEFONOS MOVILES
+
+   Reducimos proporcionalmente los textos
+   para evitar que ocupen demasiado espacio.
+*/
+
+@media (max-width: 680px) {
+
+    .hero-branded .hero-label {
+
+        font-size: 22px;
+
+        line-height: 1.2;
+
+        letter-spacing: 0;
+
+    }
+
+    .hero-branded .hero-content h1 {
+
+        font-size: 17px;
+
+    }
+
+    .hero-branded .hero-content p {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/* FIN ETAPA 05: JERARQUIA VISUAL */
+
 /* FIN DE STYLE.CSS — SDZO SYSTEM 2.1 */
