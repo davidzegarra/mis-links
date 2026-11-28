@@ -2587,3 +2587,312 @@ navigate();
    - Realizar pruebas finales.
 
    ========================================================= */
+
+
+
+/* =========================================================
+   SDZO SYSTEM 2.1
+   ETAPA 04: ESTILOS DE MARCA PERSONAL
+
+   El logotipo permanece fijo mientras cambian las
+   fotografias y los textos del carrusel.
+
+   No se modifican las dimensiones generales de la portada.
+   ========================================================= */
+
+
+/* 01. VARIABLES CONFIGURABLES
+
+   Aqui podemos ajustar el tamaño del logotipo
+   y de los textos sin modificar el resto del diseño.
+*/
+
+:root {
+
+    --hero-logo-width: 280px;
+
+    --hero-logo-mobile: 210px;
+
+    --hero-service-title: 26px;
+
+    --hero-service-description: 15px;
+
+}
+
+
+/* 02. ORGANIZACION DEL CONTENIDO */
+
+.hero-branded .hero-content {
+
+    box-sizing: border-box;
+
+    padding-top: 20px;
+
+    padding-bottom: 60px;
+
+}
+
+
+/* 03. BLOQUE FIJO DE IDENTIDAD VISUAL */
+
+.hero-brand {
+
+    position: relative;
+
+    display: block;
+
+    width: fit-content;
+
+    max-width: 100%;
+
+    margin-bottom: 12px;
+
+    z-index: 3;
+
+}
+
+
+/* 04. LOGOTIPO TRANSPARENTE
+
+   object-fit: contain conserva sus proporciones.
+
+   No aplicar los estilos de la fotografia de fondo
+   sobre el logotipo.
+*/
+
+.hero .hero-brand-logo {
+
+    position: relative;
+
+    display: block;
+
+    inset: auto;
+
+    width: var(--hero-logo-width);
+
+    max-width: 100%;
+
+    height: auto;
+
+    max-height: 120px;
+
+    object-fit: contain;
+
+    object-position: left center;
+
+    border: none;
+
+    border-radius: 0;
+
+    opacity: 1;
+
+    filter: drop-shadow(
+        0 2px 5px rgba(0, 0, 0, 0.45)
+    );
+
+}
+
+
+/* 05. IDENTIDAD ALTERNATIVA
+
+   Se muestra solamente cuando el archivo PNG
+   no esta disponible.
+*/
+
+.hero-brand-fallback {
+
+    color: #ffffff;
+
+}
+
+.hero-brand-fallback strong {
+
+    display: block;
+
+    font-size: 30px;
+
+    font-weight: 800;
+
+    color: #00ff99;
+
+}
+
+.hero-brand-fallback span {
+
+    display: block;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+.hero-brand-fallback small {
+
+    display: block;
+
+    font-size: 10px;
+
+    color: #00ff99;
+
+    margin-top: 5px;
+
+}
+
+
+/* 06. LINEA DECORATIVA BAJO EL LOGOTIPO */
+
+.hero-brand::after {
+
+    content: "";
+
+    display: block;
+
+    width: 45px;
+
+    height: 3px;
+
+    margin-top: 10px;
+
+    border-radius: 4px;
+
+    background: #00ff99;
+
+    box-shadow: 0 0 8px #00ff9960;
+
+}
+
+
+/* 07. CATEGORIA DINAMICA DE CADA PORTADA */
+
+.hero-branded .hero-label {
+
+    font-size: 10px;
+
+    line-height: 1.3;
+
+    letter-spacing: 1px;
+
+    color: #00ff99;
+
+    margin-bottom: 6px;
+
+}
+
+
+/* 08. TITULOS DINAMICOS MAS PEQUEÑOS
+
+   El logotipo sera el protagonista.
+   El titulo del servicio tendra menor tamaño.
+*/
+
+.hero-branded .hero-content h1 {
+
+    font-size: var(--hero-service-title);
+
+    line-height: 1.12;
+
+    margin-top: 6px;
+
+    margin-bottom: 10px;
+
+    font-weight: 700;
+
+}
+
+
+/* 09. DESCRIPCION DE CADA ACTIVIDAD */
+
+.hero-branded .hero-content p {
+
+    font-size: var(--hero-service-description);
+
+    line-height: 1.4;
+
+    margin-top: 8px;
+
+    margin-bottom: 15px;
+
+    max-width: 520px;
+
+    color: #e1eee6;
+
+}
+
+
+/* 10. BOTONES DEL CARRUSEL */
+
+.hero-branded .hero-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 10px;
+
+}
+
+.hero-branded .hero-buttons a {
+
+    font-size: 13px;
+
+    padding: 11px 16px;
+
+}
+
+
+/* 11. ADAPTACION A TELEFONOS MOVILES */
+
+@media (max-width: 680px) {
+
+    .hero-branded .hero-content {
+
+        padding-top: 16px;
+
+        padding-bottom: 60px;
+
+    }
+
+    .hero .hero-brand-logo {
+
+        width: var(--hero-logo-mobile);
+
+        max-height: 95px;
+
+    }
+
+    .hero-brand {
+
+        margin-bottom: 10px;
+
+    }
+
+    .hero-branded .hero-content h1 {
+
+        font-size: 23px;
+
+    }
+
+    .hero-branded .hero-content p {
+
+        font-size: 13px;
+
+        line-height: 1.4;
+
+    }
+
+    .hero-branded .hero-buttons a {
+
+        font-size: 12px;
+
+        padding: 10px 12px;
+
+    }
+
+}
+
+/* =========================================================
+   FIN DE LOS ESTILOS DE MARCA PERSONAL
+   ========================================================= */
