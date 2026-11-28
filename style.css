@@ -2311,43 +2311,41 @@ body::after {
 .hero-image-link:focus-visible { outline: 3px solid #00ff99; outline-offset: -5px; }
 
 /* =========================================================
-   ETAPA 04: IDENTIDAD DE MARCA PERSONAL
-   El logo se crea mediante app.js y permanece fijo.
-   Ajustar estos valores para modificar los tamaños.
-   Se conservan las alturas base de la etapa 02:
-   420 px en ordenador y 430 px en móvil.
+   ETAPA 04: MARCA PERSONAL Y JERARQUÍA DE LA PORTADA
+   Incluye los ajustes de la antigua etapa 05.
+   No modifica las fotografías ni la animación Matrix.
    ========================================================= */
 :root {
     --hero-logo-width: 300px;
     --hero-logo-mobile: 220px;
-    --hero-service-title: 26px;
-    --hero-service-description: 15px;
+    --hero-service-title: 28px;       /* Nombre del servicio */
+    --hero-service-subtitle: 19px;    /* Frase publicitaria */
+    --hero-service-description: 14px; /* Descripción */
     --hero-height-desktop: 420px;
     --hero-height-mobile: 430px;
 }
 
-/* Altura constante para evitar saltos al cambiar de portada.
-   El contenido comienza arriba: la marca no cambia de posición. */
+/* Altura constante y marca alineada arriba. */
 .hero.hero-branded {
     height: var(--hero-height-desktop);
     min-height: var(--hero-height-desktop);
     align-items: flex-start;
 }
+
+/* Sin desplazamiento interno: ajustar espacios, no ocultar textos. */
 .hero-branded .hero-content {
     width: 100%;
-    padding: 20px 30px 60px;
     max-width: 720px;
-    max-height: 100%;
-    overflow-y: auto;
-    scrollbar-width: thin;
+    padding: 14px 30px 48px;
+    overflow: visible;
 }
 
-/* Marca fija; reservar espacio incluso mientras carga el PNG. */
+/* Logotipo permanente: conserva sus proporciones. */
 .hero-brand {
     position: relative;
     width: fit-content;
     max-width: 100%;
-    margin-bottom: 10px;
+    margin-bottom: 6px;
 }
 .hero .hero-brand-logo {
     position: relative;
@@ -2363,53 +2361,62 @@ body::after {
     opacity: 1;
     filter: drop-shadow(0 2px 5px #00000070);
 }
-/* Si el PNG falla, app.js muestra esta marca alternativa. */
+
+/* Identidad alternativa si el archivo PNG no carga. */
 .hero-brand-fallback { min-height: 120px; color: white; }
 .hero-brand-fallback strong { display: block; font-size: 30px; color: #00ff99; }
 .hero-brand-fallback span { display: block; font-size: 12px; letter-spacing: 1px; }
 .hero-brand-fallback small { display: block; font-size: 10px; color: #00ff99; margin-top: 5px; }
 .hero .hero-brand-logo[hidden], .hero-brand-fallback[hidden] { display: none !important; }
 
-/* Línea verde decorativa debajo de la identidad. */
+/* Línea decorativa bajo la marca. */
 .hero-brand::after {
     content: "";
     display: block;
     width: 45px;
     height: 3px;
-    margin-top: 6px;
+    margin-top: 5px;
     border-radius: 4px;
     background: #00ff99;
     box-shadow: 0 0 8px #00ff9960;
 }
 
-/* Textos de cada actividad: secundarios respecto de la marca. */
+/* Título principal de cada servicio: el mayor de los textos. */
 .hero-branded .hero-label {
     display: block;
-    font-size: 10px;
-    line-height: 1.3;
-    letter-spacing: 1px;
-    color: #00ff99;
-    margin-bottom: 4px;
-}
-.hero-branded .hero-content h1 {
     font-size: var(--hero-service-title);
-    line-height: 1.12;
-    margin: 5px 0 8px;
-    font-weight: 700;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: .5px;
+    color: #00ff99;
+    margin: 0 0 5px;
+    text-shadow: 0 2px 8px #00000080;
+}
+
+/* Frase publicitaria secundaria. */
+.hero-branded .hero-content h1 {
+    font-size: var(--hero-service-subtitle);
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 6px;
     text-shadow: 0 2px 8px #0008;
 }
+
+/* Descripción de la actividad. */
 .hero-branded .hero-content p {
     font-size: var(--hero-service-description);
     line-height: 1.4;
-    margin: 5px 0 10px;
+    margin: 0 0 8px;
     max-width: 520px;
     color: #e1eee6;
 }
+
+/* Botones de los servicios. */
 .hero-branded .hero-buttons {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 8px;
+    margin-top: 0;
 }
 .hero-branded .hero-buttons a {
     font-size: 13px;
@@ -2417,160 +2424,47 @@ body::after {
     max-width: 100%;
 }
 
-/* Teléfonos: tamaño de marca y controles más compactos.
-   Las ocho fotografías y su encuadre no se modifican. */
+/* Pantallas medianas: compactar cuando el menú ocupa espacio. */
+@media (min-width: 681px) and (max-width: 1050px) {
+    .hero-branded .hero-content { padding: 12px 18px 48px; }
+    .hero .hero-brand-logo { height: 95px; }
+    .hero-brand-fallback { min-height: 95px; }
+    .hero-branded .hero-label { font-size: 23px; }
+    .hero-branded .hero-content h1 { font-size: 17px; }
+    .hero-branded .hero-content p { font-size: 13px; }
+    .hero-branded .hero-buttons a { font-size: 12px; padding: 8px 12px; }
+}
+
+/* Móviles: conservar la altura de 430 px y compactar textos. */
 @media (max-width: 680px) {
     .hero.hero-branded {
         height: var(--hero-height-mobile);
         min-height: var(--hero-height-mobile);
     }
-    .hero-branded .hero-content { padding: 14px 18px 58px; }
+    .hero-branded .hero-content { padding: 14px 18px 48px; }
     .hero .hero-brand-logo { width: var(--hero-logo-mobile); height: 88px; }
     .hero-brand-fallback { min-height: 88px; }
-    .hero-brand { margin-bottom: 8px; }
-    .hero-branded .hero-content h1 { font-size: 23px; }
+    .hero-branded .hero-label { font-size: 22px; letter-spacing: 0; }
+    .hero-branded .hero-content h1 { font-size: 17px; }
     .hero-branded .hero-content p { font-size: 13px; }
-    .hero-branded .hero-buttons a { font-size: 12px; padding: 9px 12px; }
+    .hero-branded .hero-buttons a { font-size: 12px; padding: 8px 12px; }
     .hero-controls { gap: 6px; padding: 5px 8px; max-width: calc(100% - 12px); }
-    .hero-controls .hero-dot { width: 8px; height: 8px; flex-shrink: 0; }
     .hero-controls button { padding: 5px; }
-    .hero-controls .hero-dot { padding: 0; }
+    .hero-controls .hero-dot { width: 8px; height: 8px; flex-shrink: 0; padding: 0; }
 }
-@media (max-width: 360px) {
-    .hero-branded .hero-content { padding-inline: 12px; }
-    .hero-branded .hero-content h1 { font-size: 21px; }
+
+/* Móviles muy estrechos: reservar espacio para los controles. */
+@media (max-width: 380px) {
+    .hero-branded .hero-content { padding: 10px 12px 44px; }
+    .hero .hero-brand-logo { height: 76px; }
+    .hero-brand-fallback { min-height: 76px; }
+    .hero-branded .hero-label { font-size: 19px; }
+    .hero-branded .hero-content h1 { font-size: 16px; }
+    .hero-branded .hero-content p { font-size: 12px; }
+    .hero-branded .hero-buttons { gap: 5px; }
+    .hero-branded .hero-buttons a { font-size: 11px; padding: 7px 9px; }
     .hero-controls { gap: 4px; }
 }
-
-
-/* =====================================================
-   SDZO SYSTEM 2.1
-   ETAPA 05: JERARQUIA VISUAL DE LA PORTADA
-
-   OBJETIVOS:
-   - Mantener el logotipo como elemento principal.
-   - Aumentar el tamaño del nombre del servicio.
-   - Reducir el tamaño de la frase publicitaria.
-   - Mantener las dimensiones de la portada.
-   - Conservar las fotografias originales.
-   ===================================================== */
-
-
-/* 01. TITULO PRINCIPAL DEL SERVICIO
-
-   Ejemplos:
-   EDICION AUDIOVISUAL
-   MANTENIMIENTO INFORMATICO
-   DISEÑO GRAFICO
-
-   Modificar font-size para cambiar su tamaño.
-*/
-
-.hero-branded .hero-label {
-
-    display: block;
-
-    font-size: 28px;
-
-    font-weight: 800;
-
-    letter-spacing: 0.5px;
-
-    line-height: 1.2;
-
-    color: #00ff99;
-
-    margin-top: 8px;
-
-    margin-bottom: 10px;
-
-    text-shadow: 0 2px 8px #00000080;
-
-}
-
-
-/* 02. FRASE PUBLICITARIA
-
-   Texto complementario debajo del titulo.
-   Debe ser mas pequeño que el nombre del servicio.
-*/
-
-.hero-branded .hero-content h1 {
-
-    font-size: 19px;
-
-    font-weight: 600;
-
-    line-height: 1.25;
-
-    margin-top: 5px;
-
-    margin-bottom: 10px;
-
-}
-
-
-/* 03. DESCRIPCION DE LA ACTIVIDAD */
-
-.hero-branded .hero-content p {
-
-    font-size: 14px;
-
-    line-height: 1.5;
-
-    color: #e1eee6;
-
-    margin-top: 5px;
-
-    margin-bottom: 12px;
-
-}
-
-
-/* 04. ESPACIADO DE LOS BOTONES */
-
-.hero-branded .hero-buttons {
-
-    margin-top: 10px;
-
-    gap: 10px;
-
-}
-
-
-/* 05. ADAPTACION A TELEFONOS MOVILES
-
-   Reducimos proporcionalmente los textos
-   para evitar que ocupen demasiado espacio.
-*/
-
-@media (max-width: 680px) {
-
-    .hero-branded .hero-label {
-
-        font-size: 22px;
-
-        line-height: 1.2;
-
-        letter-spacing: 0;
-
-    }
-
-    .hero-branded .hero-content h1 {
-
-        font-size: 17px;
-
-    }
-
-    .hero-branded .hero-content p {
-
-        font-size: 13px;
-
-    }
-
-}
-
-
-/* FIN ETAPA 05: JERARQUIA VISUAL */
+/* FIN ETAPA 04: MARCA PERSONAL Y JERARQUÍA VISUAL */
 
 /* FIN DE STYLE.CSS — SDZO SYSTEM 2.1 */
