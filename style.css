@@ -225,35 +225,276 @@ body::after {
 }
 
 
-/* IDENTIDAD DE LA MARCA */
 
-.sidebar h2 {
+/* =====================================================
+   IDENTIDAD PERSONAL DEL MENU LATERAL
+   SDZO SYSTEM 2.1
 
-  margin: 10px 0 5px;
+   Contiene los estilos del escudo, halo verde,
+   nombre completo y formacion profesional.
 
-  color: var(--green);
+   No modifica la portada principal ni la lluvia Matrix.
+   ===================================================== */
 
-  text-shadow: 0 0 10px #00ff99;
 
-  text-align: center;
+/* 01. CONTENEDOR DE LA IDENTIDAD PERSONAL */
 
-  font-size: 25px;
+.sidebar-identity {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 5px;
+
+    margin-bottom: 8px;
 
 }
 
-.brand-subtitle {
 
-  color: var(--text-secondary);
+/* 02. ENLACES DEL ESCUDO Y NOMBRE
 
-  font-size: 10px;
+   Permiten abrir la seccion Sobre mi.
+   Eliminamos el fondo de los enlaces normales
+   del menu para conservar la identidad visual.
+*/
 
-  letter-spacing: 1.5px;
+.sidebar .sidebar-shield-link,
+.sidebar .sidebar-person-link {
 
-  text-align: center;
+    display: block;
 
-  margin: 0 0 10px;
+    padding: 0;
+
+    margin: 0;
+
+    background: transparent;
+
+    border: none;
 
 }
+
+.sidebar .sidebar-shield-link:hover,
+.sidebar .sidebar-person-link:hover {
+
+    background: transparent;
+
+}
+
+
+/* 03. HALO VERDE DIFUMINADO
+
+   Modificar el valor 0.35 para aumentar
+   o reducir la intensidad del resplandor.
+
+   0.15 = intensidad baja.
+   0.35 = intensidad media.
+   0.60 = intensidad alta.
+*/
+
+.sidebar-shield-halo {
+
+    width: 110px;
+
+    height: 110px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(0, 255, 100, 0.35) 0%,
+        rgba(0, 255, 100, 0.10) 45%,
+        transparent 72%
+    );
+
+}
+
+
+/* 04. ESCUDO OFICIAL TRANSPARENTE
+
+   Cambiar width y height para modificar
+   el tamaño del escudo.
+
+   Actualmente: 95 x 95 pixeles.
+*/
+
+.sidebar-shield {
+
+    display: block;
+
+    width: 95px;
+
+    height: 95px;
+
+    object-fit: contain;
+
+    filter: drop-shadow(
+        0 0 6px rgba(0, 255, 100, 0.30)
+    );
+
+    transition: transform 0.25s ease;
+
+}
+
+
+/* Efecto suave al pasar el cursor sobre el escudo */
+
+.sidebar-shield-link:hover .sidebar-shield {
+
+    transform: scale(1.05);
+
+}
+
+
+/* 05. NOMBRES Y APELLIDOS */
+
+.sidebar-person-name {
+
+    text-align: center;
+
+    line-height: 1.3;
+
+}
+
+
+/* Nombres en verde neon */
+
+.sidebar-person-name span {
+
+    display: block;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    color: #00ff99;
+
+    text-shadow: 0 0 8px #00ff9940;
+
+}
+
+
+/* Apellidos en color blanco */
+
+.sidebar-person-name strong {
+
+    display: block;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    color: #ffffff;
+
+}
+
+
+/* 06. FORMACION PROFESIONAL
+
+   Texto secundario de menor tamaño
+   que los nombres y apellidos.
+*/
+
+.sidebar-profession {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+    margin-top: 5px;
+
+    color: #b6c8bf;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+
+}
+
+
+/* 07. LINEA VERDE DECORATIVA */
+
+.sidebar-identity-line {
+
+    width: 80%;
+
+    height: 1px;
+
+    margin: 8px 0 3px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00ff9980,
+        transparent
+    );
+
+}
+
+
+/* 08. TITULO DE SERVICIOS TECNOLOGICOS */
+
+.sidebar .sidebar-service-title {
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    line-height: 1.3;
+
+    letter-spacing: 0.5px;
+
+    color: #00ff99;
+
+    margin: 2px 0 5px;
+
+    text-align: center;
+
+    text-shadow: 0 0 6px #00ff9930;
+
+}
+
+
+/* 09. ACCESIBILIDAD
+
+   Desactivar el movimiento del escudo si
+   el visitante prefiere movimiento reducido.
+*/
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sidebar-shield {
+
+        transition: none;
+
+    }
+
+    .sidebar-shield-link:hover .sidebar-shield {
+
+        transform: none;
+
+    }
+
+}
+
+/* FIN DE IDENTIDAD PERSONAL DEL MENU LATERAL */
+
 
 
 /* TÍTULOS DE CATEGORÍAS */
