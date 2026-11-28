@@ -1,4 +1,3 @@
-
 /* =========================================
    SDZO SYSTEM 2.0
    TECHNOLOGY & DIGITAL SOLUTIONS
@@ -2291,9 +2290,155 @@ body::after {
 
 /* FIN DE LA ETAPA 01 */
 
+/* =========================================================
+   SDZO SYSTEM 2.1 — ETAPA 03: PORTADAS CLICABLES
+   Este bloque corresponde a style.css, NO a app.js.
+   La fotografía conserva su encuadre original.
+   ========================================================= */
 
+/* El enlace cubre la fotografía, pero no los controles. */
+.hero-image-link {
+    position: absolute;
+    inset: 0;
+    display: block;
+    z-index: 1;
+    cursor: pointer;
+}
+.hero-content { position: relative; z-index: 2; pointer-events: none; }
+.hero-content a, .hero-content button { pointer-events: auto; }
+.hero-controls { z-index: 5; }
+.hero-buttons a[aria-disabled="true"] { opacity: .65; pointer-events: none; }
+.hero-image-link:focus-visible { outline: 3px solid #00ff99; outline-offset: -5px; }
 
-/* =========================================
-   FIN DE STYLE.CSS
-   SDZO SYSTEM 2.0
-========================================== */
+/* =========================================================
+   ETAPA 04: IDENTIDAD DE MARCA PERSONAL
+   El logo se crea mediante app.js y permanece fijo.
+   Ajustar estos valores para modificar los tamaños.
+   Se conservan las alturas base de la etapa 02:
+   420 px en ordenador y 430 px en móvil.
+   ========================================================= */
+:root {
+    --hero-logo-width: 300px;
+    --hero-logo-mobile: 220px;
+    --hero-service-title: 26px;
+    --hero-service-description: 15px;
+    --hero-height-desktop: 420px;
+    --hero-height-mobile: 430px;
+}
+
+/* Altura constante para evitar saltos al cambiar de portada.
+   El contenido comienza arriba: la marca no cambia de posición. */
+.hero.hero-branded {
+    height: var(--hero-height-desktop);
+    min-height: var(--hero-height-desktop);
+    align-items: flex-start;
+}
+.hero-branded .hero-content {
+    width: 100%;
+    padding: 20px 30px 60px;
+    max-width: 720px;
+    max-height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+/* Marca fija; reservar espacio incluso mientras carga el PNG. */
+.hero-brand {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+.hero .hero-brand-logo {
+    position: relative;
+    display: block;
+    inset: auto;
+    width: var(--hero-logo-width);
+    max-width: 100%;
+    height: 120px;
+    object-fit: contain;
+    object-position: left center;
+    border: 0;
+    border-radius: 0;
+    opacity: 1;
+    filter: drop-shadow(0 2px 5px #00000070);
+}
+/* Si el PNG falla, app.js muestra esta marca alternativa. */
+.hero-brand-fallback { min-height: 120px; color: white; }
+.hero-brand-fallback strong { display: block; font-size: 30px; color: #00ff99; }
+.hero-brand-fallback span { display: block; font-size: 12px; letter-spacing: 1px; }
+.hero-brand-fallback small { display: block; font-size: 10px; color: #00ff99; margin-top: 5px; }
+.hero .hero-brand-logo[hidden], .hero-brand-fallback[hidden] { display: none !important; }
+
+/* Línea verde decorativa debajo de la identidad. */
+.hero-brand::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    margin-top: 6px;
+    border-radius: 4px;
+    background: #00ff99;
+    box-shadow: 0 0 8px #00ff9960;
+}
+
+/* Textos de cada actividad: secundarios respecto de la marca. */
+.hero-branded .hero-label {
+    display: block;
+    font-size: 10px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+    color: #00ff99;
+    margin-bottom: 4px;
+}
+.hero-branded .hero-content h1 {
+    font-size: var(--hero-service-title);
+    line-height: 1.12;
+    margin: 5px 0 8px;
+    font-weight: 700;
+    text-shadow: 0 2px 8px #0008;
+}
+.hero-branded .hero-content p {
+    font-size: var(--hero-service-description);
+    line-height: 1.4;
+    margin: 5px 0 10px;
+    max-width: 520px;
+    color: #e1eee6;
+}
+.hero-branded .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+.hero-branded .hero-buttons a {
+    font-size: 13px;
+    padding: 9px 14px;
+    max-width: 100%;
+}
+
+/* Teléfonos: tamaño de marca y controles más compactos.
+   Las ocho fotografías y su encuadre no se modifican. */
+@media (max-width: 680px) {
+    .hero.hero-branded {
+        height: var(--hero-height-mobile);
+        min-height: var(--hero-height-mobile);
+    }
+    .hero-branded .hero-content { padding: 14px 18px 58px; }
+    .hero .hero-brand-logo { width: var(--hero-logo-mobile); height: 88px; }
+    .hero-brand-fallback { min-height: 88px; }
+    .hero-brand { margin-bottom: 8px; }
+    .hero-branded .hero-content h1 { font-size: 23px; }
+    .hero-branded .hero-content p { font-size: 13px; }
+    .hero-branded .hero-buttons a { font-size: 12px; padding: 9px 12px; }
+    .hero-controls { gap: 6px; padding: 5px 8px; max-width: calc(100% - 12px); }
+    .hero-controls .hero-dot { width: 8px; height: 8px; flex-shrink: 0; }
+    .hero-controls button { padding: 5px; }
+    .hero-controls .hero-dot { padding: 0; }
+}
+@media (max-width: 360px) {
+    .hero-branded .hero-content { padding-inline: 12px; }
+    .hero-branded .hero-content h1 { font-size: 21px; }
+    .hero-controls { gap: 4px; }
+}
+/* FIN DE STYLE.CSS — SDZO SYSTEM 2.1 */
