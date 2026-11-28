@@ -1,4 +1,3 @@
-
 /* =========================================================
    SDZO SYSTEM 2.1
    ARCHIVO: app.js
@@ -1512,7 +1511,7 @@ navigate();
     if (!hero) return;
 
 
-    const heroImage = hero.querySelector("img");
+    const heroImage = hero.querySelector(":scope > img");
 
     const heroLabel = hero.querySelector(".hero-label");
 
@@ -2588,311 +2587,39 @@ navigate();
 
    ========================================================= */
 
-
-
 /* =========================================================
-   SDZO SYSTEM 2.1
-   ETAPA 04: ESTILOS DE MARCA PERSONAL
-
-   El logotipo permanece fijo mientras cambian las
-   fotografias y los textos del carrusel.
-
-   No se modifican las dimensiones generales de la portada.
+   15. IDENTIDAD DE MARCA PERSONAL
+   El logo se crea una sola vez y no cambia con el carrusel.
+   El nombre del PNG debe coincidir con el archivo de GitHub.
    ========================================================= */
-
-
-/* 01. VARIABLES CONFIGURABLES
-
-   Aqui podemos ajustar el tamaño del logotipo
-   y de los textos sin modificar el resto del diseño.
-*/
-
-:root {
-
-    --hero-logo-width: 280px;
-
-    --hero-logo-mobile: 210px;
-
-    --hero-service-title: 26px;
-
-    --hero-service-description: 15px;
-
-}
-
-
-/* 02. ORGANIZACION DEL CONTENIDO */
-
-.hero-branded .hero-content {
-
-    box-sizing: border-box;
-
-    padding-top: 20px;
-
-    padding-bottom: 60px;
-
-}
-
-
-/* 03. BLOQUE FIJO DE IDENTIDAD VISUAL */
-
-.hero-brand {
-
-    position: relative;
-
-    display: block;
-
-    width: fit-content;
-
-    max-width: 100%;
-
-    margin-bottom: 12px;
-
-    z-index: 3;
-
-}
-
-
-/* 04. LOGOTIPO TRANSPARENTE
-
-   object-fit: contain conserva sus proporciones.
-
-   No aplicar los estilos de la fotografia de fondo
-   sobre el logotipo.
-*/
-
-.hero .hero-brand-logo {
-
-    position: relative;
-
-    display: block;
-
-    inset: auto;
-
-    width: var(--hero-logo-width);
-
-    max-width: 100%;
-
-    height: auto;
-
-    max-height: 120px;
-
-    object-fit: contain;
-
-    object-position: left center;
-
-    border: none;
-
-    border-radius: 0;
-
-    opacity: 1;
-
-    filter: drop-shadow(
-        0 2px 5px rgba(0, 0, 0, 0.45)
-    );
-
-}
-
-
-/* 05. IDENTIDAD ALTERNATIVA
-
-   Se muestra solamente cuando el archivo PNG
-   no esta disponible.
-*/
-
-.hero-brand-fallback {
-
-    color: #ffffff;
-
-}
-
-.hero-brand-fallback strong {
-
-    display: block;
-
-    font-size: 30px;
-
-    font-weight: 800;
-
-    color: #00ff99;
-
-}
-
-.hero-brand-fallback span {
-
-    display: block;
-
-    font-size: 12px;
-
-    letter-spacing: 1px;
-
-}
-
-.hero-brand-fallback small {
-
-    display: block;
-
-    font-size: 10px;
-
-    color: #00ff99;
-
-    margin-top: 5px;
-
-}
-
-
-/* 06. LINEA DECORATIVA BAJO EL LOGOTIPO */
-
-.hero-brand::after {
-
-    content: "";
-
-    display: block;
-
-    width: 45px;
-
-    height: 3px;
-
-    margin-top: 10px;
-
-    border-radius: 4px;
-
-    background: #00ff99;
-
-    box-shadow: 0 0 8px #00ff9960;
-
-}
-
-
-/* 07. CATEGORIA DINAMICA DE CADA PORTADA */
-
-.hero-branded .hero-label {
-
-    font-size: 10px;
-
-    line-height: 1.3;
-
-    letter-spacing: 1px;
-
-    color: #00ff99;
-
-    margin-bottom: 6px;
-
-}
-
-
-/* 08. TITULOS DINAMICOS MAS PEQUEÑOS
-
-   El logotipo sera el protagonista.
-   El titulo del servicio tendra menor tamaño.
-*/
-
-.hero-branded .hero-content h1 {
-
-    font-size: var(--hero-service-title);
-
-    line-height: 1.12;
-
-    margin-top: 6px;
-
-    margin-bottom: 10px;
-
-    font-weight: 700;
-
-}
-
-
-/* 09. DESCRIPCION DE CADA ACTIVIDAD */
-
-.hero-branded .hero-content p {
-
-    font-size: var(--hero-service-description);
-
-    line-height: 1.4;
-
-    margin-top: 8px;
-
-    margin-bottom: 15px;
-
-    max-width: 520px;
-
-    color: #e1eee6;
-
-}
-
-
-/* 10. BOTONES DEL CARRUSEL */
-
-.hero-branded .hero-buttons {
-
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 10px;
-
-    margin-top: 10px;
-
-}
-
-.hero-branded .hero-buttons a {
-
-    font-size: 13px;
-
-    padding: 11px 16px;
-
-}
-
-
-/* 11. ADAPTACION A TELEFONOS MOVILES */
-
-@media (max-width: 680px) {
-
-    .hero-branded .hero-content {
-
-        padding-top: 16px;
-
-        padding-bottom: 60px;
-
+(function () {
+    const hero = document.querySelector(".hero");
+    const content = hero?.querySelector(".hero-content");
+    if (!content || content.querySelector(".hero-brand")) return;
+    const brand = document.createElement("div");
+    brand.className = "hero-brand";
+    const logo = document.createElement("img");
+    logo.className = "hero-brand-logo";
+    logo.alt = "SDZO SYSTEM · IT & DIGITAL SOLUTIONS · Tecnología, creatividad y seguridad";
+    logo.width = 1983;
+    logo.height = 793;
+    logo.decoding = "async";
+    // Si falta el PNG, mostrar la identidad en texto.
+    const fallback = document.createElement("div");
+    fallback.className = "hero-brand-fallback";
+    fallback.hidden = true;
+    for (const [tag, text] of [["strong", "SDZO SYSTEM"], ["span", "IT & DIGITAL SOLUTIONS"], ["small", "TECNOLOGÍA · CREATIVIDAD · SEGURIDAD"]]) {
+        const node = document.createElement(tag);
+        node.textContent = text;
+        fallback.append(node);
     }
-
-    .hero .hero-brand-logo {
-
-        width: var(--hero-logo-mobile);
-
-        max-height: 95px;
-
-    }
-
-    .hero-brand {
-
-        margin-bottom: 10px;
-
-    }
-
-    .hero-branded .hero-content h1 {
-
-        font-size: 23px;
-
-    }
-
-    .hero-branded .hero-content p {
-
-        font-size: 13px;
-
-        line-height: 1.4;
-
-    }
-
-    .hero-branded .hero-buttons a {
-
-        font-size: 12px;
-
-        padding: 10px 12px;
-
-    }
-
-}
-
-/* =========================================================
-   FIN DE LOS ESTILOS DE MARCA PERSONAL
-   ========================================================= */
+    logo.addEventListener("error", () => {
+        logo.hidden = true;
+        fallback.hidden = false;
+    });
+    logo.src = "img/logo-sdzo-transparente.png";
+    brand.append(logo, fallback);
+    content.prepend(brand);
+    hero.classList.add("hero-branded");
+})();
+/* FIN DEL ARCHIVO APP.JS CORREGIDO */
