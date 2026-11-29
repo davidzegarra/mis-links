@@ -8,20 +8,23 @@
 
 <head>
 
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
 
-<meta name="viewport"
-      content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-<meta name="description"
-      content="SDZO SYSTEM: soporte informático, redes,
-      automatización, soluciones digitales y ciberseguridad.">
+    <meta name="description"
+          content="SDZO SYSTEM: soporte informático, redes,
+          automatización, soluciones digitales y ciberseguridad.">
 
-<meta name="theme-color" content="#050a0d">
+    <meta name="theme-color" content="#050a0d">
 
-<title>SDZO SYSTEM | Tecnología y Soluciones Digitales</title>
+    <title>SDZO SYSTEM | Tecnología y Soluciones Digitales</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Estilos independientes de videos -->
+    <link rel="stylesheet" href="videos.css">
 
 </head>
 
@@ -41,222 +44,231 @@
 
 <aside class="sidebar" id="sidebar">
 
+    <!-- IDENTIDAD VISUAL DEL MENU LATERAL -->
 
-<!-- =====================================================
+    <div class="sidebar-identity">
 
-<!-- =====================================================
-     IDENTIDAD VISUAL DEL MENU LATERAL
-     SDZO SYSTEM 2.1
+        <!-- Escudo oficial con halo verde -->
 
-     Diseño compacto:
-     - Escudo oficial con halo verde.
-     - Titulo general de servicios tecnologicos.
-     - Acceso al perfil profesional mediante el escudo.
-     ===================================================== -->
+        <a href="#sobre-mi"
+           class="sidebar-shield-link"
+           aria-label="Conocer mi perfil profesional">
 
-<div class="sidebar-identity">
+            <div class="sidebar-shield-halo">
 
-    <!-- 01. Escudo oficial con halo verde -->
+                <img src="img/escudo-sdzo.png"
+                     alt="Escudo oficial de SDZO SYSTEM"
+                     class="sidebar-shield"
+                     width="95"
+                     height="95">
 
-    <a href="#sobre-mi"
-       class="sidebar-shield-link"
-       aria-label="Conocer mi perfil profesional">
+            </div>
 
-        <div class="sidebar-shield-halo">
+        </a>
 
-            <img
-                src="img/escudo-sdzo.png"
-                alt="Escudo oficial de SDZO SYSTEM"
-                class="sidebar-shield"
-                width="95"
-                height="95"
-            >
+        <h2 class="sidebar-service-title">
+            SERVICIOS TECNOLÓGICOS
+        </h2>
+
+    </div>
+
+    <!-- FIN DE IDENTIDAD VISUAL -->
+
+
+    <!-- VIDEO ORIGINAL DEL PLANETA -->
+
+    <video id="sidebarVideo"
+           autoplay
+           muted
+           loop
+           playsinline>
+
+        <source src="fondo_final.mp4" type="video/mp4">
+
+    </video>
+
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+
+    <nav class="navigation" aria-label="Menú principal">
+
+        <p class="menu-label">GENERAL</p>
+
+        <a href="#inicio" class="nav-link active">
+            🏠 Inicio
+        </a>
+
+
+        <!-- SUBMENÚ DE SERVICIOS INFORMÁTICOS -->
+
+        <details class="submenu">
+
+            <summary>💻 Servicios informáticos</summary>
+
+            <div class="submenu-items">
+
+                <a href="#mantenimiento">
+                    Mantenimiento informático
+                </a>
+
+                <a href="#redes">
+                    Redes y conectividad
+                </a>
+
+                <a href="#optimizacion">
+                    Optimización de equipos
+                </a>
+
+                <a href="#software">
+                    Instalación de software
+                </a>
+
+                <a href="#impresoras">
+                    Impresoras y periféricos
+                </a>
+
+                <a href="#soporte-remoto">
+                    Asistencia remota
+                </a>
+
+            </div>
+
+        </details>
+
+
+        <!-- SUBMENÚ DE SOLUCIONES DIGITALES -->
+
+        <details class="submenu">
+
+            <summary>⚙️ Soluciones digitales</summary>
+
+            <div class="submenu-items">
+
+                <a href="#automatizacion">
+                    Automatización
+                </a>
+
+                <a href="#dashboard">
+                    Dashboards web
+                </a>
+
+                <a href="#ofimatica">
+                    Ofimática profesional
+                </a>
+
+                <a href="#inteligencia-artificial">
+                    Inteligencia artificial
+                </a>
+
+                <a href="#diseno">
+                    Diseño gráfico
+                </a>
+
+                <a href="#video">
+                    Edición audiovisual
+                </a>
+
+            </div>
+
+        </details>
+
+
+        <!-- PERFIL PROFESIONAL -->
+
+        <a href="#sobre-mi" class="nav-link">
+            👤 Sobre mí
+        </a>
+
+
+        <!-- PORTAFOLIO -->
+
+        <a href="#proyectos" class="nav-link">
+            📂 Portafolio
+        </a>
+
+
+        <!-- NUEVO MENU DE VIDEOS Y TUTORIALES -->
+
+        <a href="#videos-tutoriales" class="nav-link">
+            ▶️ Videos y tutoriales
+        </a>
+
+
+        <!-- SUBMENÚ DE CIBERSEGURIDAD -->
+
+        <p class="menu-label">CIBERSEGURIDAD</p>
+
+        <details class="submenu">
+
+            <summary>🛡️ Seguridad informática</summary>
+
+            <div class="submenu-items">
+
+                <a href="#ciberseguridad">
+                    Asesoramiento en seguridad
+                </a>
+
+                <a href="#noticias">
+                    Cyber News
+                </a>
+
+            </div>
+
+        </details>
+
+
+        <!-- ÁREA PRIVADA ORIGINAL -->
+
+        <p class="menu-label">RECURSOS</p>
+
+        <a href="#"
+           id="linksToggle"
+           aria-expanded="false"
+           aria-controls="linksMenu">
+
+            🔒 Área privada ▼
+
+        </a>
+
+        <div id="linksMenu" hidden>
+
+            <button class="folder" data-folder="programas1">
+                📁 Programas 1 🔒
+            </button>
+
+            <button class="folder" data-folder="programas2">
+                📁 Programas 2 🔒
+            </button>
 
         </div>
 
-    </a>
 
-    <!-- 02. Titulo general de actividades -->
+        <!-- CONTACTO -->
 
-    <h2 class="sidebar-service-title">
-        SERVICIOS TECNOLÓGICOS
-    </h2>
+        <a href="#contacto" class="nav-link">
+            ✉️ Contacto
+        </a>
 
-</div>
+        <a href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
+           target="_blank"
+           rel="noopener noreferrer">
 
-<!-- FIN DE IDENTIDAD VISUAL DEL MENU LATERAL -->
+            LinkedIn ↗
 
+        </a>
 
+    </nav>
 
-<!-- VIDEO ORIGINAL -->
 
-<video id="sidebarVideo"
-       autoplay
-       muted
-       loop
-       playsinline>
+    <!-- PIE DEL MENU LATERAL -->
 
-  <source src="fondo_final.mp4" type="video/mp4">
+    <div class="sidebar-footer">
 
-</video>
+        <p>🟢 SDZO SYSTEM</p>
 
+        <small>Madrid, España</small>
 
-<!-- NAVEGACIÓN PRINCIPAL -->
-
-<nav class="navigation" aria-label="Menú principal">
-
-<p class="menu-label">GENERAL</p>
-
-<a href="#inicio" class="nav-link active">
-  🏠 Inicio
-</a>
-
-
-<!-- SUBMENÚ DE SERVICIOS INFORMÁTICOS -->
-
-<details class="submenu">
-
-  <summary>💻 Servicios informáticos</summary>
-
-  <div class="submenu-items">
-
-    <a href="#mantenimiento">Mantenimiento informático</a>
-
-    <a href="#redes">Redes y conectividad</a>
-
-    <a href="#optimizacion">Optimización de equipos</a>
-
-    <a href="#software">Instalación de software</a>
-
-    <a href="#impresoras">Impresoras y periféricos</a>
-
-    <a href="#soporte-remoto">Asistencia remota</a>
-
-  </div>
-
-</details>
-
-
-<!-- SUBMENÚ DE SOLUCIONES DIGITALES -->
-
-<details class="submenu">
-
-  <summary>⚙️ Soluciones digitales</summary>
-
-  <div class="submenu-items">
-
-    <a href="#automatizacion">Automatización</a>
-
-    <a href="#dashboard">Dashboards web</a>
-
-    <a href="#ofimatica">Ofimática profesional</a>
-
-    <a href="#inteligencia-artificial">Inteligencia artificial</a>
-
-    <a href="#diseno">Diseño gráfico</a>
-
-    <a href="#video">Edición audiovisual</a>
-
-  </div>
-
-</details>
-
-<a href="#sobre-mi" class="nav-link">
-  👤 Sobre mí
-</a>
-
-<a href="#proyectos" class="nav-link">
-  📂 Portafolio
-</a>
-
-
-<!-- =========================================
-     MENU DE VIDEOS Y TUTORIALES
-
-     Abre la biblioteca multimedia de SDZO.
-     ========================================= -->
-
-<a href="#videos-tutoriales" class="nav-link">
-
-    ▶️ Videos y tutoriales
-
-</a>
-
-<!-- FIN DEL MENU DE VIDEOS -->
-
-     
-<!-- SUBMENÚ DE CIBERSEGURIDAD -->
-
-<p class="menu-label">CIBERSEGURIDAD</p>
-
-<details class="submenu">
-
-  <summary>🛡️ Seguridad informática</summary>
-
-  <div class="submenu-items">
-
-    <a href="#ciberseguridad">
-      Asesoramiento en seguridad
-    </a>
-
-    <a href="#noticias">
-      Cyber News
-    </a>
-
-  </div>
-
-</details>
-
-
-<!-- ÁREA PRIVADA ORIGINAL -->
-
-<p class="menu-label">RECURSOS</p>
-
-<a href="#"
-   id="linksToggle"
-   aria-expanded="false"
-   aria-controls="linksMenu">
-
-   🔒 Área privada ▼
-
-</a>
-
-<div id="linksMenu" hidden>
-
-  <button class="folder" data-folder="programas1">
-    📁 Programas 1 🔒
-  </button>
-
-  <button class="folder" data-folder="programas2">
-    📁 Programas 2 🔒
-  </button>
-
-</div>
-
-
-<!-- CONTACTO -->
-
-<a href="#contacto" class="nav-link">
-  ✉️ Contacto
-</a>
-
-<a href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
-   target="_blank"
-   rel="noopener noreferrer">
-
-   LinkedIn ↗
-
-</a>
-
-</nav>
-
-<div class="sidebar-footer">
-
-  <p>🟢 SDZO SYSTEM</p>
-
-  <small>Madrid, España</small>
-
-</div>
+    </div>
 
 </aside>
 
@@ -267,883 +279,1083 @@
 
 <main class="main" id="mainContent">
 
-<!-- BOTÓN DE MENÚ PARA MÓVILES -->
-
-<button id="mobileMenu"
-        class="mobile-menu"
-        type="button"
-        aria-label="Abrir menú"
-        aria-expanded="false"
-        aria-controls="sidebar">
-
-  ☰ SDZO SYSTEM
-
-</button>
-
-
-<!-- =========================================
-     05. PORTADA PRINCIPAL
-========================================== -->
-
-<section id="inicio" class="page-section">
-
-<div class="hero">
-
-  <img src="img/portada.webp"
-       alt="Espacio de trabajo informático y tecnología digital"
-       width="1280"
-       height="720"
-       fetchpriority="high">
-
-  <div class="hero-content">
-
-    <span class="hero-label">
-      TECNOLOGÍA · SEGURIDAD · INNOVACIÓN
-    </span>
-
-    <h1 class="glow">
-
-      Tu tecnología,<br>
-
-      <span>nuestras soluciones.</span>
-
-    </h1>
-
-    <p>
-      Soporte informático, automatización de procesos,
-      soluciones digitales y seguridad informática.
-    </p>
-
-    <div class="hero-buttons">
-
-      <a href="#servicios" class="btn-primary">
-        Explorar servicios
-      </a>
-
-      <a href="#sobre-mi" class="btn-secondary">
-        Conocer SDZO
-      </a>
-
-    </div>
-
-  </div>
-
-</div>
-
-
-<!-- =========================================
-     06. TARJETAS DE SERVICIOS
-========================================== -->
-
-<div id="servicios" class="services-section">
-
-<h2>Servicios tecnológicos</h2>
-
-<p class="section-description">
-
-  Soluciones informáticas y digitales
-  para particulares y organizaciones.
-
-</p>
-
-<div class="services-grid">
-
-
-<!-- SERVICIO 01: MANTENIMIENTO -->
-
-<a href="#mantenimiento" class="service-card">
-
-  <img src="img/mantenimiento.webp"
-       alt="Mantenimiento preventivo de ordenadores"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Mantenimiento informático</h3>
-
-    <p>Mantenimiento de ordenadores y portátiles.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 02: REDES -->
-
-<a href="#redes" class="service-card">
-
-  <img src="img/redes.webp"
-       alt="Cableado Ethernet y conexiones de red"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Redes y conectividad</h3>
-
-    <p>Ethernet, crimpado RJ45, routers y Wi-Fi.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 03: OPTIMIZACIÓN -->
-
-<a href="#optimizacion" class="service-card">
-
-  <img src="img/optimizacion.webp"
-       alt="Actualización de memoria RAM y discos SSD"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Actualización y optimización de equipos</h3>
-
-    <p>Ampliación de hardware y mejora del rendimiento.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 04: SOFTWARE -->
-
-<a href="#software" class="service-card">
-
-  <img src="img/software.webp"
-       alt="Instalación de programas en un ordenador"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Instalación de software</h3>
-
-    <p>Aplicaciones, antivirus y controladores.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 05: IMPRESORAS -->
-
-<a href="#impresoras" class="service-card">
-
-  <img src="img/impresoras.webp"
-       alt="Configuración de impresoras en red"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Impresoras y periféricos</h3>
-
-    <p>Instalación y configuración de dispositivos.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 06: SOPORTE REMOTO -->
-
-<a href="#soporte-remoto" class="service-card">
-
-  <img src="img/soporte-remoto.webp"
-       alt="Asistencia informática mediante conexión remota"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Asistencia técnica remota</h3>
-
-    <p>Soporte a distancia para aplicaciones y programas.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 07: AUTOMATIZACIÓN -->
-
-<a href="#automatizacion" class="service-card">
-
-  <img src="img/automatizacion.webp"
-       alt="Automatización de procesos e integración de datos"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Automatización e integración de datos</h3>
-
-    <p>Google Apps Script, hojas de cálculo y Firebase.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 08: DASHBOARDS -->
-
-<a href="#dashboard" class="service-card">
-
-  <img src="img/dashboard.webp"
-       alt="Panel web de indicadores y resultados"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Dashboards e indicadores de gestión</h3>
-
-    <p>Visualización web de resultados y productividad.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 09: OFIMÁTICA -->
-
-<a href="#ofimatica" class="service-card">
-
-  <img src="img/ofimatica.webp"
-       alt="Herramientas ofimáticas y hojas de cálculo"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Ofimática y gestión de información</h3>
-
-    <p>Microsoft Office y hojas de cálculo.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 10: INTELIGENCIA ARTIFICIAL -->
-
-<a href="#inteligencia-artificial" class="service-card">
-
-  <img src="img/inteligencia-artificial.webp"
-       alt="Inteligencia artificial aplicada a proyectos"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Inteligencia artificial y productividad</h3>
-
-    <p>Asistencia en proyectos y organización de trabajos.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 11: DISEÑO GRÁFICO -->
-
-<a href="#diseno" class="service-card">
-
-  <img src="img/diseno.webp"
-       alt="Diseño gráfico y creación de materiales digitales"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Diseño gráfico digital</h3>
-
-    <p>Tarjetas comerciales y materiales publicitarios.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-<!-- SERVICIO 12: EDICIÓN DE VIDEO -->
-
-<a href="#video" class="service-card">
-
-  <img src="img/video.webp"
-       alt="Edición de contenido audiovisual"
-       width="640" height="360"
-       loading="lazy" decoding="async">
-
-  <div class="service-content">
-
-    <h3>Edición audiovisual</h3>
-
-    <p>Edición de vídeos y contenidos multimedia.</p>
-
-    <span>Ver detalles →</span>
-
-  </div>
-
-</a>
-
-
-</div>
-
-</div>
-
-
-<!-- =========================================
-     07. SERVICIO DESTACADO DE CIBERSEGURIDAD
-========================================== -->
-
-<a href="#ciberseguridad" class="security-banner">
-
-  <img src="img/ciberseguridad.webp"
-       alt="Seguridad informática y protección de información"
-       width="960" height="540"
-       loading="lazy" decoding="async">
-
-  <div class="security-content">
-
-    <span>ESPECIALIZACIÓN PROFESIONAL</span>
-
-    <h2>Seguridad informática</h2>
-
-    <p>
-      Asesoramiento en protección de información,
-      seguridad de dispositivos y prevención de riesgos digitales.
-    </p>
-
-    <span>Conocer más →</span>
-
-  </div>
-
-</a>
-
-</section>
-
-
-<!-- =========================================
-     08. FICHAS INDIVIDUALES DE SERVICIOS
-     CONTENIDO AMPLIABLE
-========================================== -->
-
-<section id="serviceDetails" class="service-details">
-
-<article id="mantenimiento" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Mantenimiento informático</h2>
-
-  <p>
-    Mantenimiento preventivo de ordenadores y portátiles,
-    limpieza, diagnóstico y revisión del funcionamiento.
-  </p>
-
-</article>
-
-<article id="redes" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Redes y conectividad</h2>
-
-  <p>
-    Cableado Ethernet, crimpado de conectores RJ45,
-    configuración de routers y redes Wi-Fi.
-  </p>
-
-</article>
-
-<article id="optimizacion" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Actualización y optimización de equipos</h2>
-
-  <p>
-    Asesoramiento en ampliación de memoria RAM,
-    instalación de discos SSD y sustitución de componentes
-    compatibles para mejorar el rendimiento.
-  </p>
-
-</article>
-
-<article id="software" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Instalación de software</h2>
-
-  <p>
-    Instalación y configuración de aplicaciones,
-    antivirus y controladores debidamente licenciados.
-  </p>
-
-</article>
-
-<article id="impresoras" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Impresoras y periféricos</h2>
-
-  <p>
-    Configuración de impresoras locales, inalámbricas
-    y compartidas mediante redes.
-  </p>
-
-</article>
-
-<article id="soporte-remoto" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Asistencia técnica remota</h2>
-
-  <p>
-    Instalación y configuración de aplicaciones a distancia
-    mediante conexiones autorizadas por el usuario.
-  </p>
-
-</article>
-
-<article id="automatizacion" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Automatización e integración de datos</h2>
-
-  <p>
-    Automatización de tareas repetitivas mediante
-    Google Apps Script e integración de información
-    con bases de datos Firebase.
-  </p>
-
-</article>
-
-<article id="dashboard" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Dashboards e indicadores de gestión</h2>
-
-  <p>
-    Desarrollo de paneles web para visualizar resultados,
-    indicadores de producción y seguimiento de actividades.
-  </p>
-
-</article>
-
-<article id="ofimatica" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Ofimática y gestión de información</h2>
-
-  <p>
-    Manejo de Microsoft Office y hojas de cálculo
-    para organizar documentos e información.
-  </p>
-
-</article>
-
-<article id="inteligencia-artificial" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Inteligencia artificial y productividad</h2>
-
-  <p>
-    Aplicación de herramientas de inteligencia artificial
-    para apoyar proyectos, organizar trabajos
-    y mejorar la productividad.
-  </p>
-
-</article>
-
-<article id="diseno" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Diseño gráfico digital</h2>
-
-  <p>
-    Diseño de tarjetas de presentación, publicidad
-    y materiales gráficos. Nivel intermedio.
-  </p>
-
-</article>
-
-<article id="video" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Edición audiovisual</h2>
-
-  <p>
-    Edición de vídeos y preparación de contenidos
-    multimedia. Nivel intermedio.
-  </p>
-
-</article>
-
-<article id="ciberseguridad" class="service-detail">
-
-  <a href="#servicios">← Volver a servicios</a>
-
-  <h2>Asesoramiento en seguridad informática</h2>
-
-  <p>
-    Orientación sobre protección de información,
-    prevención de riesgos y buenas prácticas
-    de seguridad digital.
-  </p>
-
-</article>
-
-</section>
-
-
-<!-- =========================================
-     09. PERFIL PROFESIONAL
-========================================== -->
-
-<section id="sobre-mi" class="page-section">
-
-<div class="profile-panel">
-
-  <span>PERFIL PROFESIONAL</span>
-
-  <h2>Sobre mí</h2>
-
-  <h3>Sixto David Zegarra Orosco</h3>
-
-  <p>
-    Ingeniero de Sistemas y Máster en Seguridad Informática.
-  </p>
-
-  <p>
-    Profesional con experiencia en actividades
-    administrativas, soporte informático,
-    gestión de información y herramientas digitales.
-  </p>
-
-  <p>
-    Interesado en la integración de tecnología,
-    automatización de procesos, seguridad informática
-    e inteligencia artificial para mejorar la productividad.
-  </p>
-
-  <div class="skills">
-
-    <span>Soporte TI</span>
-
-    <span>Seguridad informática</span>
-
-    <span>Google Apps Script</span>
-
-    <span>Firebase</span>
-
-    <span>Gestión administrativa</span>
-
-    <span>Inteligencia artificial</span>
-
-  </div>
-
-  <a class="btn-primary linkedin-button"
-     href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
-     target="_blank"
-     rel="noopener noreferrer">
-
-     Ver perfil en LinkedIn ↗
-
-  </a>
-
-</div>
-
-</section>
-
-
-<!-- =========================================
-     10. PORTAFOLIO DE PROYECTOS
-========================================== -->
-
-<section id="proyectos" class="page-section">
-
-<h2>Proyectos e innovación</h2>
-
-<div class="projects-grid">
-
-  <article class="project-card">
-
-    <span>EXTENSIÓN DE NAVEGADOR</span>
-
-    <h3>Respaldo de conversaciones</h3>
-
-    <p>
-      Extensión de Chrome para respaldar conversaciones
-      de un proyecto propio de ChatGPT en archivos TXT
-      almacenados en Google Drive.
-    </p>
-
-    <small>Prototipo funcional</small>
-
-  </article>
-
-  <article class="project-card">
-
-    <span>AUTOMATIZACIÓN</span>
-
-    <h3>Integración de datos de viáticos</h3>
-
-    <p>
-      Sincronización de información desde Google Sheets
-      hacia Firebase mediante Google Apps Script.
-    </p>
-
-    <small>
-      Integración funcional. Sistema de alertas en desarrollo.
-    </small>
-
-  </article>
-
-  <article class="project-card">
-
-    <span>DESARROLLO WEB</span>
-
-    <h3>SDZO Cyber Hub</h3>
-
-    <p>
-      Portal tecnológico desarrollado mediante HTML,
-      CSS y JavaScript, con noticias de ciberseguridad
-      y enlaces protegidos mediante cifrado AES-256.
-    </p>
-
-    <small>Proyecto en evolución</small>
-
-  </article>
-
-</div>
-
-</section>
-
-
-<!-- =========================================
-     11. NOTICIAS DE CIBERSEGURIDAD
-     IDENTIFICADORES ORIGINALES CONSERVADOS
-========================================== -->
-
-<section id="noticias" class="page-section">
-
-<div class="news">
-
-  <div class="header">
-
-    <h2 class="glow">CYBER NEWS</h2>
-
-    <button id="refreshNews" type="button">
-
-      Actualizar noticias
+    <!-- BOTÓN DE MENÚ PARA MÓVILES -->
+
+    <button id="mobileMenu"
+            class="mobile-menu"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="sidebar">
+
+        ☰ SDZO SYSTEM
 
     </button>
 
-  </div>
 
-  <p>
+    <!-- =========================================
+         05. PORTADA PRINCIPAL
 
-    Actualidad, amenazas, vulnerabilidades
-    y novedades de ciberseguridad.
+         El carrusel y el logotipo se gestionan
+         mediante app.js.
+    ========================================== -->
 
-  </p>
+    <section id="inicio" class="page-section">
 
-  <div id="newsBox">
+        <div class="hero">
 
-    Cargando noticias...
+            <img src="img/portada.webp"
+                 alt="Espacio de trabajo informático y tecnología digital"
+                 width="1280"
+                 height="720"
+                 fetchpriority="high">
 
-  </div>
+            <div class="hero-content">
 
-</div>
+                <span class="hero-label">
+                    TECNOLOGÍA · SEGURIDAD · INNOVACIÓN
+                </span>
 
-</section>
+                <h1 class="glow">
 
+                    Tu tecnología,<br>
 
-<!-- =========================================
-     12. CONTACTO Y REDES PROFESIONALES
-========================================== -->
+                    <span>nuestras soluciones.</span>
 
-<section id="contacto" class="page-section">
+                </h1>
 
-<div class="contact-panel">
+                <p>
+                    Soporte informático, automatización de procesos,
+                    soluciones digitales y seguridad informática.
+                </p>
 
-  <h2>Contacto</h2>
+                <div class="hero-buttons">
 
-  <p>Madrid, España</p>
+                    <a href="#servicios" class="btn-primary">
+                        Explorar servicios
+                    </a>
 
-  <p>
+                    <a href="#sobre-mi" class="btn-secondary">
+                        Conocer SDZO
+                    </a>
 
-    Conoce mi trayectoria profesional,
-    competencias y proyectos tecnológicos.
+                </div>
 
-  </p>
+            </div>
 
-  <div class="contact-links">
-
-    <a href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
-       class="social-link"
-       target="_blank"
-       rel="noopener noreferrer">
-
-       LinkedIn ↗
-
-    </a>
-
-  </div>
-
-  <!--
-    ESPACIO RESERVADO PARA FUTURAS REDES SOCIALES
-
-    WhatsApp
-    Instagram
-    YouTube
-    TikTok
-
-    Se activarán cuando corresponda.
-  -->
-
-</div>
-
-</section>
+        </div>
 
 
-<!-- =========================================
-     13. PIE DE PÁGINA
-========================================== -->
+        <!-- =========================================
+             06. TARJETAS DE SERVICIOS
+        ========================================== -->
 
-<footer class="footer">
+        <div id="servicios" class="services-section">
 
-  <p>© 2026 SDZO SYSTEM</p>
+            <h2>Servicios tecnológicos</h2>
 
-  <p>Tecnología, seguridad e innovación.</p>
+            <p class="section-description">
+                Soluciones informáticas y digitales
+                para particulares y organizaciones.
+            </p>
 
-  <a href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
-     target="_blank"
-     rel="noopener noreferrer">
+            <div class="services-grid">
 
-     LinkedIn
 
-  </a>
+                <!-- SERVICIO 01: MANTENIMIENTO -->
 
-</footer>
+                <a href="#mantenimiento" class="service-card">
+
+                    <img src="img/mantenimiento.webp"
+                         alt="Mantenimiento preventivo de ordenadores"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Mantenimiento informático</h3>
+
+                        <p>
+                            Mantenimiento de ordenadores y portátiles.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 02: REDES -->
+
+                <a href="#redes" class="service-card">
+
+                    <img src="img/redes.webp"
+                         alt="Cableado Ethernet y conexiones de red"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Redes y conectividad</h3>
+
+                        <p>
+                            Ethernet, crimpado RJ45, routers y Wi-Fi.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 03: OPTIMIZACIÓN -->
+
+                <a href="#optimizacion" class="service-card">
+
+                    <img src="img/optimizacion.webp"
+                         alt="Actualización de memoria RAM y discos SSD"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Actualización y optimización de equipos</h3>
+
+                        <p>
+                            Ampliación de hardware y mejora del rendimiento.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 04: SOFTWARE -->
+
+                <a href="#software" class="service-card">
+
+                    <img src="img/software.webp"
+                         alt="Instalación de programas en un ordenador"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Instalación de software</h3>
+
+                        <p>
+                            Aplicaciones, antivirus y controladores.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 05: IMPRESORAS -->
+
+                <a href="#impresoras" class="service-card">
+
+                    <img src="img/impresoras.webp"
+                         alt="Configuración de impresoras en red"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Impresoras y periféricos</h3>
+
+                        <p>
+                            Instalación y configuración de dispositivos.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 06: SOPORTE REMOTO -->
+
+                <a href="#soporte-remoto" class="service-card">
+
+                    <img src="img/soporte-remoto.webp"
+                         alt="Asistencia informática mediante conexión remota"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Asistencia técnica remota</h3>
+
+                        <p>
+                            Soporte a distancia para aplicaciones y programas.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 07: AUTOMATIZACIÓN -->
+
+                <a href="#automatizacion" class="service-card">
+
+                    <img src="img/automatizacion.webp"
+                         alt="Automatización de procesos e integración de datos"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Automatización e integración de datos</h3>
+
+                        <p>
+                            Google Apps Script, hojas de cálculo y Firebase.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 08: DASHBOARDS -->
+
+                <a href="#dashboard" class="service-card">
+
+                    <img src="img/dashboard.webp"
+                         alt="Panel web de indicadores y resultados"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Dashboards e indicadores de gestión</h3>
+
+                        <p>
+                            Visualización web de resultados y productividad.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 09: OFIMÁTICA -->
+
+                <a href="#ofimatica" class="service-card">
+
+                    <img src="img/ofimatica.webp"
+                         alt="Herramientas ofimáticas y hojas de cálculo"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Ofimática y gestión de información</h3>
+
+                        <p>
+                            Microsoft Office y hojas de cálculo.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 10: INTELIGENCIA ARTIFICIAL -->
+
+                <a href="#inteligencia-artificial" class="service-card">
+
+                    <img src="img/inteligencia-artificial.webp"
+                         alt="Inteligencia artificial aplicada a proyectos"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Inteligencia artificial y productividad</h3>
+
+                        <p>
+                            Asistencia en proyectos y organización de trabajos.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 11: DISEÑO GRÁFICO -->
+
+                <a href="#diseno" class="service-card">
+
+                    <img src="img/diseno.webp"
+                         alt="Diseño gráfico y creación de materiales digitales"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Diseño gráfico digital</h3>
+
+                        <p>
+                            Tarjetas comerciales y materiales publicitarios.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- SERVICIO 12: EDICIÓN DE VIDEO -->
+
+                <a href="#video" class="service-card">
+
+                    <img src="img/video.webp"
+                         alt="Edición de contenido audiovisual"
+                         width="640"
+                         height="360"
+                         loading="lazy"
+                         decoding="async">
+
+                    <div class="service-content">
+
+                        <h3>Edición audiovisual</h3>
+
+                        <p>
+                            Edición de vídeos y contenidos multimedia.
+                        </p>
+
+                        <span>Ver detalles →</span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             07. SERVICIO DESTACADO DE CIBERSEGURIDAD
+        ========================================== -->
+
+        <a href="#ciberseguridad" class="security-banner">
+
+            <img src="img/ciberseguridad.webp"
+                 alt="Seguridad informática y protección de información"
+                 width="960"
+                 height="540"
+                 loading="lazy"
+                 decoding="async">
+
+            <div class="security-content">
+
+                <span>ESPECIALIZACIÓN PROFESIONAL</span>
+
+                <h2>Seguridad informática</h2>
+
+                <p>
+                    Asesoramiento en protección de información,
+                    seguridad de dispositivos y prevención de riesgos digitales.
+                </p>
+
+                <span>Conocer más →</span>
+
+            </div>
+
+        </a>
+
+
+        <!-- =========================================
+             08. NUEVO VIDEO DESTACADO EN INICIO
+
+             La miniatura se genera desde videos.js.
+             El video se reproduce en la biblioteca.
+        ========================================== -->
+
+        <div class="media-featured">
+
+            <h2>Videos y tutoriales</h2>
+
+            <p>
+                Descubre contenidos, proyectos y novedades
+                del mundo de la tecnología.
+            </p>
+
+            <div id="featuredVideo"></div>
+
+            <a href="#videos-tutoriales" class="btn-primary">
+                Explorar todos los videos
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================================
+         09. FICHAS INDIVIDUALES DE SERVICIOS
+         CONTENIDO AMPLIABLE
+    ========================================== -->
+
+    <section id="serviceDetails" class="service-details">
+
+
+        <!-- MANTENIMIENTO -->
+
+        <article id="mantenimiento" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Mantenimiento informático</h2>
+
+            <p>
+                Mantenimiento preventivo de ordenadores y portátiles,
+                limpieza, diagnóstico y revisión del funcionamiento.
+            </p>
+
+        </article>
+
+
+        <!-- REDES -->
+
+        <article id="redes" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Redes y conectividad</h2>
+
+            <p>
+                Cableado Ethernet, crimpado de conectores RJ45,
+                configuración de routers y redes Wi-Fi.
+            </p>
+
+        </article>
+
+
+        <!-- OPTIMIZACIÓN -->
+
+        <article id="optimizacion" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Actualización y optimización de equipos</h2>
+
+            <p>
+                Asesoramiento en ampliación de memoria RAM,
+                instalación de discos SSD y sustitución de componentes
+                compatibles para mejorar el rendimiento.
+            </p>
+
+        </article>
+
+
+        <!-- SOFTWARE -->
+
+        <article id="software" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Instalación de software</h2>
+
+            <p>
+                Instalación y configuración de aplicaciones,
+                antivirus y controladores debidamente licenciados.
+            </p>
+
+        </article>
+
+
+        <!-- IMPRESORAS -->
+
+        <article id="impresoras" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Impresoras y periféricos</h2>
+
+            <p>
+                Configuración de impresoras locales, inalámbricas
+                y compartidas mediante redes.
+            </p>
+
+        </article>
+
+
+        <!-- ASISTENCIA REMOTA -->
+
+        <article id="soporte-remoto" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Asistencia técnica remota</h2>
+
+            <p>
+                Instalación y configuración de aplicaciones a distancia
+                mediante conexiones autorizadas por el usuario.
+            </p>
+
+        </article>
+
+
+        <!-- AUTOMATIZACIÓN -->
+
+        <article id="automatizacion" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Automatización e integración de datos</h2>
+
+            <p>
+                Automatización de tareas repetitivas mediante
+                Google Apps Script e integración de información
+                con bases de datos Firebase.
+            </p>
+
+        </article>
+
+
+        <!-- DASHBOARDS -->
+
+        <article id="dashboard" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Dashboards e indicadores de gestión</h2>
+
+            <p>
+                Desarrollo de paneles web para visualizar resultados,
+                indicadores de producción y seguimiento de actividades.
+            </p>
+
+        </article>
+
+
+        <!-- OFIMÁTICA -->
+
+        <article id="ofimatica" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Ofimática y gestión de información</h2>
+
+            <p>
+                Manejo de Microsoft Office y hojas de cálculo
+                para organizar documentos e información.
+            </p>
+
+        </article>
+
+
+        <!-- INTELIGENCIA ARTIFICIAL -->
+
+        <article id="inteligencia-artificial" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Inteligencia artificial y productividad</h2>
+
+            <p>
+                Aplicación de herramientas de inteligencia artificial
+                para apoyar proyectos, organizar trabajos
+                y mejorar la productividad.
+            </p>
+
+        </article>
+
+
+        <!-- DISEÑO GRÁFICO -->
+
+        <article id="diseno" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Diseño gráfico digital</h2>
+
+            <p>
+                Diseño de tarjetas de presentación, publicidad
+                y materiales gráficos. Nivel intermedio.
+            </p>
+
+        </article>
+
+
+        <!-- EDICIÓN AUDIOVISUAL -->
+
+        <article id="video" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Edición audiovisual</h2>
+
+            <p>
+                Edición de vídeos y preparación de contenidos
+                multimedia. Nivel intermedio.
+            </p>
+
+        </article>
+
+
+        <!-- CIBERSEGURIDAD -->
+
+        <article id="ciberseguridad" class="service-detail">
+
+            <a href="#servicios">← Volver a servicios</a>
+
+            <h2>Asesoramiento en seguridad informática</h2>
+
+            <p>
+                Orientación sobre protección de información,
+                prevención de riesgos y buenas prácticas
+                de seguridad digital.
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- =========================================
+         10. PERFIL PROFESIONAL
+    ========================================== -->
+
+    <section id="sobre-mi" class="page-section">
+
+        <div class="profile-panel">
+
+            <span>PERFIL PROFESIONAL</span>
+
+            <h2>Sobre mí</h2>
+
+            <h3>Sixto David Zegarra Orosco</h3>
+
+            <p>
+                Ingeniero de Sistemas y Máster en Seguridad Informática.
+            </p>
+
+            <p>
+                Profesional con experiencia en actividades
+                administrativas, soporte informático,
+                gestión de información y herramientas digitales.
+            </p>
+
+            <p>
+                Interesado en la integración de tecnología,
+                automatización de procesos, seguridad informática
+                e inteligencia artificial para mejorar la productividad.
+            </p>
+
+            <div class="skills">
+
+                <span>Soporte TI</span>
+
+                <span>Seguridad informática</span>
+
+                <span>Google Apps Script</span>
+
+                <span>Firebase</span>
+
+                <span>Gestión administrativa</span>
+
+                <span>Inteligencia artificial</span>
+
+            </div>
+
+            <a class="btn-primary linkedin-button"
+               href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Ver perfil en LinkedIn ↗
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         11. PORTAFOLIO DE PROYECTOS
+    ========================================== -->
+
+    <section id="proyectos" class="page-section">
+
+        <h2>Proyectos e innovación</h2>
+
+        <div class="projects-grid">
+
+
+            <!-- PROYECTO 01 -->
+
+            <article class="project-card">
+
+                <span>EXTENSIÓN DE NAVEGADOR</span>
+
+                <h3>Respaldo de conversaciones</h3>
+
+                <p>
+                    Extensión de Chrome para respaldar conversaciones
+                    de un proyecto propio de ChatGPT en archivos TXT
+                    almacenados en Google Drive.
+                </p>
+
+                <small>Prototipo funcional</small>
+
+            </article>
+
+
+            <!-- PROYECTO 02 -->
+
+            <article class="project-card">
+
+                <span>AUTOMATIZACIÓN</span>
+
+                <h3>Integración de datos de viáticos</h3>
+
+                <p>
+                    Sincronización de información desde Google Sheets
+                    hacia Firebase mediante Google Apps Script.
+                </p>
+
+                <small>
+                    Integración funcional. Sistema de alertas en desarrollo.
+                </small>
+
+            </article>
+
+
+            <!-- PROYECTO 03 -->
+
+            <article class="project-card">
+
+                <span>DESARROLLO WEB</span>
+
+                <h3>SDZO Cyber Hub</h3>
+
+                <p>
+                    Portal tecnológico desarrollado mediante HTML,
+                    CSS y JavaScript, con noticias de ciberseguridad
+                    y enlaces protegidos mediante cifrado AES-256.
+                </p>
+
+                <small>Proyecto en evolución</small>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         12. NUEVA BIBLIOTECA MULTIMEDIA
+
+         Videos alojados en YouTube y TikTok.
+         No se almacenan videos pesados en GitHub.
+
+         El contenido se gestiona desde videos.js.
+         Los estilos se gestionan desde videos.css.
+    ========================================== -->
+
+    <section id="videos-tutoriales" class="page-section">
+
+        <div class="media-panel">
+
+            <h2>Videos y tutoriales</h2>
+
+            <p>
+                Descubre, aprende y experimenta
+                con la tecnología.
+            </p>
+
+
+            <!-- BUSCADOR DE VIDEOS -->
+
+            <input type="search"
+                   id="videoSearch"
+                   class="media-search"
+                   placeholder="Buscar videos..."
+                   aria-label="Buscar videos">
+
+
+            <!-- FILTROS POR CATEGORÍA -->
+
+            <div id="videoFilters"
+                 class="media-filters"
+                 aria-label="Categorías de videos">
+
+            </div>
+
+
+            <!-- REPRODUCTOR PRINCIPAL -->
+
+            <div id="videoPlayer"
+                 class="media-player">
+
+            </div>
+
+
+            <!-- INFORMACIÓN DEL VIDEO -->
+
+            <div id="videoInformation"
+                 class="media-information">
+
+            </div>
+
+
+            <!-- BIBLIOTECA DE MINIATURAS -->
+
+            <h3>Explorar videos</h3>
+
+            <div id="videoLibrary"
+                 class="media-library">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         13. NOTICIAS DE CIBERSEGURIDAD
+         IDENTIFICADORES ORIGINALES CONSERVADOS
+    ========================================== -->
+
+    <section id="noticias" class="page-section">
+
+        <div class="news">
+
+            <div class="header">
+
+                <h2 class="glow">CYBER NEWS</h2>
+
+                <button id="refreshNews" type="button">
+
+                    Actualizar noticias
+
+                </button>
+
+            </div>
+
+            <p>
+                Actualidad, amenazas, vulnerabilidades
+                y novedades de ciberseguridad.
+            </p>
+
+            <div id="newsBox">
+
+                Cargando noticias...
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         14. CONTACTO Y REDES PROFESIONALES
+    ========================================== -->
+
+    <section id="contacto" class="page-section">
+
+        <div class="contact-panel">
+
+            <h2>Contacto</h2>
+
+            <p>Madrid, España</p>
+
+            <p>
+                Conoce mi trayectoria profesional,
+                competencias y proyectos tecnológicos.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
+                   class="social-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn ↗
+
+                </a>
+
+            </div>
+
+            <!--
+                ESPACIO RESERVADO PARA FUTURAS REDES SOCIALES
+
+                WhatsApp
+                Instagram
+                YouTube
+                TikTok
+
+                Se activarán cuando corresponda.
+            -->
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         15. PIE DE PÁGINA
+    ========================================== -->
+
+    <footer class="footer">
+
+        <p>© 2026 SDZO SYSTEM</p>
+
+        <p>Tecnología, seguridad e innovación.</p>
+
+        <a href="https://www.linkedin.com/in/sixto-david-zegarra-orosco-a093a7142/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            LinkedIn
+
+        </a>
+
+    </footer>
 
 </main>
 
 
 <!-- =========================================
-     14. VENTANA DE ACCESO RESTRINGIDO
+     16. VENTANA DE ACCESO RESTRINGIDO
      ESTRUCTURA ORIGINAL CONSERVADA
+     NO MODIFICAR
 ========================================== -->
 
 <dialog id="accessDialog"
         aria-labelledby="accessTitle">
 
-<form id="accessForm">
+    <form id="accessForm">
 
-<h2 id="accessTitle">
+        <h2 id="accessTitle">
 
-  🔐 ACCESO RESTRINGIDO
+            🔐 ACCESO RESTRINGIDO
 
-</h2>
+        </h2>
 
-<p id="folderName"></p>
+        <p id="folderName"></p>
 
-<input type="text"
-       name="username"
-       value="SDZO SYSTEM"
-       autocomplete="username"
-       class="sr-only"
-       tabindex="-1"
-       aria-label="Usuario"
-       readonly>
+        <input type="text"
+               name="username"
+               value="SDZO SYSTEM"
+               autocomplete="username"
+               class="sr-only"
+               tabindex="-1"
+               aria-label="Usuario"
+               readonly>
 
-<label for="password">
+        <label for="password">
 
-  Contraseña de seguridad
+            Contraseña de seguridad
 
-</label>
+        </label>
 
-<input id="password"
-       name="password"
-       type="password"
-       autocomplete="current-password"
-       required
-       autofocus>
+        <input id="password"
+               name="password"
+               type="password"
+               autocomplete="current-password"
+               required
+               autofocus>
 
-<label class="show">
+        <label class="show">
 
-  <input type="checkbox" id="showPassword">
+            <input type="checkbox" id="showPassword">
 
-  Mostrar contraseña
+            Mostrar contraseña
 
-</label>
+        </label>
 
-<p id="accessStatus"
-   role="status"
-   aria-live="polite"></p>
+        <p id="accessStatus"
+           role="status"
+           aria-live="polite">
 
-<div class="actions">
+        </p>
 
-  <button id="unlock" type="submit">
+        <div class="actions">
 
-    DESBLOQUEAR
+            <button id="unlock" type="submit">
 
-  </button>
+                DESBLOQUEAR
 
-  <button id="cancel" type="button">
+            </button>
 
-    Cancelar
+            <button id="cancel" type="button">
 
-  </button>
+                Cancelar
 
-</div>
+            </button>
 
-</form>
+        </div>
+
+    </form>
 
 </dialog>
 
 
 <!-- =========================================
-     15. JAVASCRIPT
+     17. ARCHIVOS JAVASCRIPT
 ========================================== -->
 
+<!-- Modulo principal original -->
 <script src="app.js"></script>
+
+<!-- Nuevo modulo de videos y tutoriales -->
+<script src="videos.js"></script>
+
+
+<!-- FIN DE INDEX.HTML - SDZO SYSTEM 2.1 -->
 
 </body>
 
